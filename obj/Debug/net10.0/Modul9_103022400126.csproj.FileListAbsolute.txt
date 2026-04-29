@@ -1,0 +1,15 @@
+D:\Modul9_103022400126\bin\Debug\net10.0\Modul9_103022400126.exe
+D:\Modul9_103022400126\bin\Debug\net10.0\Modul9_103022400126.deps.json
+D:\Modul9_103022400126\bin\Debug\net10.0\Modul9_103022400126.runtimeconfig.json
+D:\Modul9_103022400126\bin\Debug\net10.0\Modul9_103022400126.dll
+D:\Modul9_103022400126\bin\Debug\net10.0\Modul9_103022400126.pdb
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.AssemblyInfoInputs.cache
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.AssemblyInfo.cs
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.csproj.CoreCompileInputs.cache
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.sourcelink.json
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.dll
+D:\Modul9_103022400126\obj\Debug\net10.0\refint\Modul9_103022400126.dll
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.pdb
+D:\Modul9_103022400126\obj\Debug\net10.0\Modul9_103022400126.genruntimeconfig.cache
+D:\Modul9_103022400126\obj\Debug\net10.0\ref\Modul9_103022400126.dll
